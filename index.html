@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +6,6 @@
   <meta name="theme-color" content="#f5f0e7">
 
   <title>Sip a Tea</title>
-
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -15,100 +13,144 @@
 
   <header class="hero">
     <p class="eyebrow">A LITTLE SPACE FOR YOURSELF</p>
-
     <h1>Sip a Tea</h1>
 
-    <p class="subtitle">
-      A mindful pause with tea, desserts and cards.
-    </p>
+    <p class="subtitle">A mindful pause with a little sweetness.</p>
 
     <p class="welcome">
-      Take a seat. Sip a tea. Enjoy a little sweetness.
-      Pick a card and see what speaks to you today.
+      Take a seat. Have a cuppa. Make a little treat.
+      Find a moment of kindness for yourself.
     </p>
   </header>
 
   <main>
 
-    <!-- TEA SELECTION -->
+    <!-- HAVE A CUPPA -->
 
-    <section class="menu-section">
-      <p class="eyebrow">FIRST, SOMETHING TO SIP</p>
-      <h2>Choose Your Tea</h2>
+    <section class="menu-section moment-section tea-moment">
+      <p class="eyebrow">FIRST, TAKE A LITTLE PAUSE</p>
+      <h2>Have a Cuppa</h2>
+      <p class="story-zh">慢慢倒一杯茶，俾自己休息一陣。</p>
 
-      <p class="story-zh">揀一杯今日想飲的茶。</p>
+      <div class="illustration tea-illustration">
+        <svg viewBox="0 0 320 190" role="img"
+             aria-label="A teapot pouring tea into a cup">
+          <path d="M38 145 Q160 175 282 145"
+                fill="none" stroke="#d8cdbb" stroke-width="3"
+                stroke-linecap="round"/>
 
-      <div class="choice-grid">
+          <!-- Teapot -->
+          <path d="M55 65 Q55 38 92 38 H150 Q177 38 177 70
+                   V116 Q177 139 150 139 H83 Q55 139 55 116 Z"
+                fill="#c5cbb7" stroke="#8e987f" stroke-width="4"/>
 
-        <button class="choice tea-choice" data-choice="English Breakfast">
-          <span class="emoji">🫖</span>
-          <span>English Breakfast</span>
-        </button>
+          <path d="M65 66 Q25 55 27 95 Q27 120 59 116"
+                fill="none" stroke="#8e987f" stroke-width="9"
+                stroke-linecap="round"/>
 
-        <button class="choice tea-choice" data-choice="Matcha">
-          <span class="emoji">🍵</span>
-          <span>Matcha</span>
-        </button>
+          <path d="M176 72 L211 91 L178 105"
+                fill="#c5cbb7" stroke="#8e987f" stroke-width="4"
+                stroke-linejoin="round"/>
 
-        <button class="choice tea-choice" data-choice="Lemon Ice Tea">
-          <span class="emoji">🍋🧊</span>
-          <span>Lemon Ice Tea</span>
-        </button>
+          <path d="M91 38 Q111 18 135 38"
+                fill="#c5cbb7" stroke="#8e987f" stroke-width="4"/>
 
-        <button class="choice tea-choice" data-choice="Bubble Tea">
-          <span class="emoji">🧋</span>
-          <span>Bubble Tea</span>
-        </button>
+          <circle cx="113" cy="22" r="7" fill="#8e987f"/>
 
-        <button class="choice tea-choice" data-choice="Pu'er Tea">
-          <span class="emoji">☕</span>
-          <span>Pu'er Tea</span>
-        </button>
+          <!-- Pouring tea -->
+          <path d="M210 94 Q229 111 237 128"
+                fill="none" stroke="#b58a60" stroke-width="5"
+                stroke-linecap="round" stroke-dasharray="5 8"/>
 
+          <!-- Cup -->
+          <path d="M205 123 H274 L265 158 Q261 169 240 169
+                   Q218 169 214 158 Z"
+                fill="#f2d9cf" stroke="#bd9184" stroke-width="4"/>
+
+          <path d="M274 130 Q300 125 294 147 Q290 159 268 153"
+                fill="none" stroke="#bd9184" stroke-width="5"/>
+
+          <path d="M211 130 H270"
+                stroke="#b58a60" stroke-width="4"
+                stroke-linecap="round"/>
+
+          <!-- Steam -->
+          <path d="M229 111 Q218 99 229 88 M247 111 Q236 99 247 88"
+                fill="none" stroke="#b9b9a5" stroke-width="3"
+                stroke-linecap="round"/>
+        </svg>
       </div>
+
+      <p class="little-caption">A warm cup. A quiet moment.</p>
     </section>
 
 
-    <!-- DESSERT SELECTION -->
+    <!-- MAKE A TREAT -->
 
-    <section class="menu-section">
+    <section class="menu-section moment-section cake-moment">
       <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
-      <h2>Choose Your Dessert</h2>
+      <h2>Make a Treat</h2>
+      <p class="story-zh">為自己準備一件小甜點。</p>
 
-      <p class="story-zh">再選一份小甜點。</p>
+      <div class="illustration cake-illustration">
+        <svg viewBox="0 0 320 190" role="img"
+             aria-label="Cream cake with chocolate powder sprinkled on top">
 
-      <div class="choice-grid">
+          <!-- Plate -->
+          <ellipse cx="160" cy="153" rx="112" ry="17"
+                   fill="#e6d8d0"/>
 
-        <button class="choice dessert-choice" data-choice="Strawberry Cake">
-          <span class="emoji">🍰</span>
-          <span>Strawberry Cake</span>
-        </button>
+          <!-- Cake -->
+          <path d="M83 91 Q160 69 237 91 L226 143
+                   Q160 164 94 143 Z"
+                fill="#e8c9c4" stroke="#bd9184" stroke-width="4"/>
 
-        <button class="choice dessert-choice" data-choice="Pudding">
-          <span class="emoji">🍮</span>
-          <span>Pudding</span>
-        </button>
+          <!-- Cream layers -->
+          <path d="M86 104 Q160 83 234 104
+                   Q160 124 86 104"
+                fill="#fff9ef" stroke="#d9b8ad" stroke-width="3"/>
 
-        <button class="choice dessert-choice" data-choice="Sundae Ice Cream">
-          <span class="emoji">🍨</span>
-          <span>Sundae Ice Cream</span>
-        </button>
+          <path d="M94 129 Q160 148 226 129"
+                fill="none" stroke="#fff9ef" stroke-width="8"
+                stroke-linecap="round"/>
 
-        <button class="choice dessert-choice" data-choice="Fruit Tart">
-          <span class="emoji">🥧</span>
-          <span>Fruit Tart</span>
-        </button>
+          <!-- Cream top -->
+          <path d="M83 91 Q92 70 111 80 Q128 57 145 76
+                   Q162 56 178 76 Q200 57 214 81
+                   Q231 70 237 91 Q160 111 83 91"
+                fill="#fff9ef" stroke="#d9b8ad" stroke-width="3"/>
 
-        <button class="choice dessert-choice" data-choice="Roll Cake">
-          <span class="emoji">🍥</span>
-          <span>Roll Cake</span>
-        </button>
+          <!-- Chocolate powder -->
+          <g fill="#8b6852">
+            <circle cx="112" cy="79" r="3"/>
+            <circle cx="130" cy="72" r="2.5"/>
+            <circle cx="149" cy="83" r="3"/>
+            <circle cx="169" cy="72" r="2.5"/>
+            <circle cx="188" cy="81" r="3"/>
+            <circle cx="207" cy="75" r="2.5"/>
+            <circle cx="225" cy="86" r="2"/>
+            <circle cx="143" cy="94" r="2"/>
+            <circle cx="180" cy="94" r="2"/>
+          </g>
 
+          <!-- Cocoa sprinkle -->
+          <path d="M119 25 L110 43 M151 17 L145 39 M183 24 L176 44"
+                stroke="#a58a73" stroke-width="3"
+                stroke-linecap="round"/>
+
+          <!-- Spoon -->
+          <path d="M257 45 Q271 33 279 44 Q285 55 271 61
+                   L246 83"
+                fill="none" stroke="#b9a58c" stroke-width="5"
+                stroke-linecap="round"/>
+        </svg>
       </div>
+
+      <p class="little-caption">A little sweetness, made with care.</p>
     </section>
 
 
-    <!-- CARD SELECTION -->
+    <!-- YO-YO CARDS -->
 
     <section class="menu-section card-section">
       <p class="eyebrow">A MOMENT TO REFLECT</p>
@@ -147,7 +189,6 @@
     <!-- CONTINUE -->
 
     <section class="continue-section">
-
       <p class="little-note">
         A little tea. A little sweetness.
         A little space to breathe.
@@ -158,19 +199,16 @@
       </button>
 
       <p id="selectionMessage" class="selection-message">
-        Choose your tea, dessert and card theme first.
+        Choose a card theme to continue.
       </p>
-
     </section>
 
   </main>
-
 
   <footer>
     <p>Made with a little kindness by Yo-yo.</p>
     <p>A reflection, not a prediction.</p>
   </footer>
-
 
   <script src="script.js"></script>
 
