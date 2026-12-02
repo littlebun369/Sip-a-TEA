@@ -1,1 +1,178 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e7">
+
+  <title>YLittle Bun Tea Room</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <p class="eyebrow">A LITTLE SPACE FOR YOURSELF</p>
+
+    <h1>Yo-yo Tea Room</h1>
+
+    <p class="subtitle">
+      A mindful pause with tea, desserts and cards.
+    </p>
+
+    <p class="welcome">
+      Take a seat. Sip a tea. Enjoy a little sweetness.
+      Pick a card and see what speaks to you today.
+    </p>
+  </header>
+
+  <main>
+
+    <!-- TEA SELECTION -->
+
+    <section class="menu-section">
+      <p class="eyebrow">FIRST, SOMETHING TO SIP</p>
+      <h2>Choose Your Tea</h2>
+
+      <p class="story-zh">揀一杯今日想飲的茶。</p>
+
+      <div class="choice-grid">
+
+        <button class="choice tea-choice" data-choice="English Breakfast">
+          <span class="emoji">🫖</span>
+          <span>English Breakfast</span>
+        </button>
+
+        <button class="choice tea-choice" data-choice="Matcha">
+          <span class="emoji">🍵</span>
+          <span>Matcha</span>
+        </button>
+
+        <button class="choice tea-choice" data-choice="Rose Tea">
+          <span class="emoji">🌹</span>
+          <span>Rose Tea</span>
+        </button>
+
+        <button class="choice tea-choice" data-choice="Taro Bubble Tea">
+          <span class="emoji">🧋</span>
+          <span>Taro Bubble Tea</span>
+        </button>
+
+        <button class="choice tea-choice" data-choice="Pu'er Tea">
+          <span class="emoji">🍂</span>
+          <span>Pu'er Tea</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- DESSERT SELECTION -->
+
+    <section class="menu-section">
+      <p class="eyebrow">A LITTLE SOMETHING SWEET</p>
+      <h2>Choose Your Dessert</h2>
+
+      <p class="story-zh">再選一份小甜點。</p>
+
+      <div class="choice-grid">
+
+        <button class="choice dessert-choice" data-choice="Strawberry Cake">
+          <span class="emoji">🍰</span>
+          <span>Strawberry Cake</span>
+        </button>
+
+        <button class="choice dessert-choice" data-choice="Pudding">
+          <span class="emoji">🍮</span>
+          <span>Pudding</span>
+        </button>
+
+        <button class="choice dessert-choice" data-choice="French Toast">
+          <span class="emoji">🍞</span>
+          <span>French Toast</span>
+        </button>
+
+        <button class="choice dessert-choice" data-choice="Fruit Tart">
+          <span class="emoji">🥧</span>
+          <span>Fruit Tart</span>
+        </button>
+
+        <button class="choice dessert-choice" data-choice="Matcha Roll">
+          <span class="emoji">🍵</span>
+          <span>Matcha Roll</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- CARD SELECTION -->
+
+    <section class="menu-section card-section">
+      <p class="eyebrow">A MOMENT TO REFLECT</p>
+      <h2>Pick a Yo-yo Card</h2>
+
+      <p class="story-zh">
+        今日，你想探索哪一個小主題？
+      </p>
+
+      <div class="choice-grid">
+
+        <button class="choice topic-choice" data-topic="love">
+          <span class="emoji">♡</span>
+          <span>Love & Relationships</span>
+        </button>
+
+        <button class="choice topic-choice" data-topic="wellbeing">
+          <span class="emoji">☀</span>
+          <span>Health & Wellbeing</span>
+        </button>
+
+        <button class="choice topic-choice" data-topic="career">
+          <span class="emoji">✿</span>
+          <span>Study & Career</span>
+        </button>
+
+        <button class="choice topic-choice" data-topic="mindful">
+          <span class="emoji">☁</span>
+          <span>Mindful Moments</span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- CONTINUE -->
+
+    <section class="continue-section">
+
+      <p class="little-note">
+        A little tea. A little sweetness.
+        A little space to breathe.
+      </p>
+
+      <button id="continueBtn" class="main-button">
+        Continue to My Card
+      </button>
+
+      <p id="selectionMessage" class="selection-message">
+        Choose your tea, dessert and card theme first.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    <p>Made with a little kindness by Yo-yo.</p>
+    <p>A reflection, not a prediction.</p>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
