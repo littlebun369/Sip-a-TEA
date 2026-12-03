@@ -31,7 +31,7 @@ const tarotCards = [
     number: "III",
     name: "The Empress — 皇后",
     colour: "#D0B18F",
-    symbol: "scepter",
+    symbol: "crown",
     english: "Give yourself the same kindness you offer others. Good things grow with care.",
     chinese: "試著用你對待別人嘅溫柔對待自己。用心滋養，美好自然慢慢成長。"
   },
@@ -212,10 +212,11 @@ function createSymbol(type) {
       <circle cx="105" cy="39" r="7" fill="url(#gold)"/>
       <circle cx="80" cy="91" r="6" fill="url(#gold)"/>
     `,
-    wand: `
-      <path d="M48 116 L111 48" stroke="url(#gold)" stroke-width="12"/>
-      <path d="M111 48 L118 27 L125 48 L145 55 L125 63 L118 84 L111 63 L91 55Z"
-        fill="url(#gold)"/>
+   wand: `
+  <path d="M48 116 L111 48" stroke="url(#gold)" stroke-width="12"/>
+  <path d="M111 48 L119 29" stroke="#fffdf8" stroke-width="7"
+    stroke-linecap="round"/>
+  <circle cx="122" cy="25" r="5" fill="#fffdf8"/>
     `,
     priestess: `
       <path d="M80 24 Q58 42 80 58 Q102 42 80 24Z" fill="url(#gold)"/>
@@ -223,11 +224,15 @@ function createSymbol(type) {
       <circle cx="80" cy="82" r="13" fill="#7397bd" stroke="#fffdf8" stroke-width="3"/>
       <path d="M35 132 H125" stroke="url(#gold)" stroke-width="5"/>
     `,
-    scepter: `
-      <path d="M80 47 V132" stroke="url(#gold)" stroke-width="10"/>
-      <path d="M80 25 C60 25 55 48 80 60 C105 48 100 25 80 25Z"
-        fill="url(#gold)"/>
-      <path d="M59 132 H101" stroke="url(#gold)" stroke-width="8"/>
+  crown: `
+  <path d="M35 112 L43 53 L72 82 L80 35
+    L91 82 L119 53 L125 112Z"
+    fill="url(#gold)"/>
+  <path d="M42 120 H118"
+    stroke="url(#gold)" stroke-width="9"/>
+  <circle cx="43" cy="48" r="7" fill="#fffdf8"/>
+  <circle cx="80" cy="29" r="7" fill="#fffdf8"/>
+  <circle cx="120" cy="48" r="7" fill="#fffdf8"/>
     `,
     ring: `
       <ellipse cx="80" cy="94" rx="39" ry="25" fill="none"
@@ -273,11 +278,15 @@ function createSymbol(type) {
         fill="none" stroke="url(#gold)" stroke-width="4"/>
     `,
     hanged: `
-      <path d="M35 35 H125" stroke="url(#gold)" stroke-width="9"/>
-      <path d="M80 35 V53" stroke="url(#gold)" stroke-width="6"/>
-      <circle cx="80" cy="69" r="12"/>
-      <path d="M80 81 L80 111 M80 91 L57 106 M80 91 L103 106 M80 111 L62 133 M80 111 L98 133"
-        fill="none" stroke="url(#gold)" stroke-width="8"/>
+  <path d="M35 35 H125" stroke="url(#gold)" stroke-width="9"/>
+  <path d="M80 35 V53" stroke="url(#gold)" stroke-width="6"/>
+  <g transform="rotate(180 80 92)">
+    <circle cx="80" cy="69" r="12"/>
+    <path d="M80 81 L80 111 M80 91 L57 106
+      M80 91 L103 106 M80 111 L62 133
+      M80 111 L98 133"
+      fill="none" stroke="url(#gold)" stroke-width="8"/>
+  </g>
     `,
     sprout: `
       <path d="M80 130 V69" stroke="#8b9b78" stroke-width="8"/>
