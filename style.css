@@ -714,3 +714,107 @@ footer p {
   }
 }
 
+/* Little refinements */
+
+.continue-action .main-button {
+  color: #75618b;
+}
+
+/* Make sure surprises stay visible above the illustrations */
+.moments-row .illustration {
+  overflow: visible;
+}
+
+.surprise {
+  z-index: 10;
+}
+
+/* Lemon slice - small illustrated citrus slice */
+.lemon-slice {
+  top: 5%;
+  left: 7%;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 0;
+  background:
+    radial-gradient(circle at center,
+      #fff5c9 0 4px,
+      transparent 5px),
+    conic-gradient(
+      #fff3b0 0deg 45deg,
+      #f3d36e 45deg 50deg,
+      #fff3b0 50deg 90deg,
+      #f3d36e 90deg 95deg,
+      #fff3b0 95deg 135deg,
+      #f3d36e 135deg 140deg,
+      #fff3b0 140deg 180deg,
+      #f3d36e 180deg 185deg,
+      #fff3b0 185deg 225deg,
+      #f3d36e 225deg 230deg,
+      #fff3b0 230deg 270deg,
+      #f3d36e 270deg 275deg,
+      #fff3b0 275deg 315deg,
+      #f3d36e 315deg 320deg,
+      #fff3b0 320deg 360deg
+    );
+  border: 3px solid #e4bd58;
+  box-shadow: 0 2px 5px rgba(117, 102, 87, 0.15);
+}
+
+/* Chef hat - clearer soft cream shape */
+.chef-hat {
+  top: -3%;
+  right: 8%;
+  width: 34px;
+  height: 23px;
+  border: 2px solid #c8b9a8;
+  border-radius: 8px 8px 5px 5px;
+  background:
+    radial-gradient(circle at 25% 35%, #fffdf8 0 8px, transparent 9px),
+    radial-gradient(circle at 55% 22%, #fffdf8 0 10px, transparent 11px),
+    radial-gradient(circle at 82% 38%, #fffdf8 0 8px, transparent 9px),
+    #f5eee4;
+}
+
+.chef-hat::before {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: -3px;
+  width: 36px;
+  height: 7px;
+  background: #e9dfd2;
+  border: 1px solid #c8b9a8;
+  border-radius: 5px;
+}
+
+/* Mobile: keep the surprises inside the smaller illustrations */
+@media (max-width: 600px) {
+  .moments-row .illustration {
+    overflow: visible;
+    position: relative;
+  }
+
+  .surprise {
+    z-index: 20;
+  }
+
+  .lemon-slice {
+    top: 3%;
+    left: 3%;
+    width: 25px;
+    height: 25px;
+  }
+
+  .chef-hat {
+    top: -2%;
+    right: 4%;
+    transform-origin: center;
+  }
+
+  .continue-action .main-button {
+    color: #75618b;
+  }
+}
+
