@@ -499,3 +499,218 @@ footer p {
   }
 }
 
+/* =================================
+   SIP A TEA - LITTLE IMPROVEMENTS
+================================= */
+
+/* Tea and cake side by side */
+.moments-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 760px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.moments-row .moment-section {
+  min-width: 0;
+  padding: 24px 16px;
+}
+
+.moments-row .illustration {
+  max-width: 230px;
+  margin: 12px auto;
+  position: relative;
+}
+
+.moments-row .illustration svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Cloud and button in one row */
+.continue-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 18px auto;
+}
+
+.continue-action .mindful-token {
+  position: static;
+  flex-shrink: 0;
+  font-size: 38px;
+  line-height: 1;
+  margin: 0;
+}
+
+/* Soft fluffy button */
+.continue-action .main-button {
+  border-radius: 40px;
+  padding: 16px 30px;
+  background: linear-gradient(145deg, #fffdf8, #eadfd4);
+  box-shadow:
+    0 6px 0 #d6c8b8,
+    0 9px 18px rgba(117, 102, 87, 0.12),
+    inset 0 2px 5px rgba(255,255,255,0.9);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.continue-action .main-button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 0 #d6c8b8,
+    0 12px 20px rgba(117, 102, 87, 0.15),
+    inset 0 2px 5px rgba(255,255,255,0.9);
+}
+
+.continue-action .main-button:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 3px 0 #d6c8b8,
+    inset 0 2px 5px rgba(255,255,255,0.8);
+}
+
+/* Random little objects */
+.illustration {
+  position: relative;
+  overflow: visible;
+}
+
+.surprise {
+  position: absolute;
+  z-index: 5;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.5) translateY(10px);
+}
+
+.surprise.pop-in {
+  animation: littlePop 2.8s ease-in-out forwards;
+}
+
+/* Tea bag */
+.tea-bag {
+  top: 5%;
+  right: 8%;
+  width: 30px;
+  height: 38px;
+  background: #e7d6bd;
+  border: 1px solid #bba58a;
+  border-radius: 4px 4px 7px 7px;
+  color: #8b765f;
+  font-size: 7px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tea-bag::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 17px;
+  background: #a58d70;
+  bottom: 100%;
+  left: 50%;
+}
+
+/* Lemon slice */
+.lemon-slice {
+  top: 10%;
+  left: 8%;
+  font-size: 29px;
+}
+
+/* Chef hat */
+.chef-hat {
+  top: 0;
+  right: 10%;
+  width: 34px;
+  height: 25px;
+  background: #fffdf8;
+  border-radius: 14px 14px 5px 5px;
+  border: 1px solid #ddd4c8;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.chef-hat::before {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: -2px;
+  width: 36px;
+  height: 8px;
+  background: #fffdf8;
+  border: 1px solid #ddd4c8;
+  border-radius: 5px;
+}
+
+/* Cherry */
+.cherry {
+  top: 8%;
+  left: 10%;
+  font-size: 28px;
+}
+
+/* Gentle appearance and disappearance */
+@keyframes littlePop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) translateY(10px);
+  }
+  15% {
+    opacity: 1;
+    transform: scale(1.05) translateY(0);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1) translateY(-3px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.7) translateY(-12px);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .moments-row {
+    gap: 10px;
+  }
+
+  .moments-row .moment-section {
+    padding: 18px 9px;
+  }
+
+  .moments-row .illustration {
+    max-width: 100%;
+  }
+
+  .moments-row h2 {
+    font-size: 17px;
+  }
+
+  .moments-row .story-zh,
+  .moments-row .little-caption {
+    font-size: 12px;
+  }
+
+  .continue-action {
+    gap: 9px;
+  }
+
+  .continue-action .mindful-token {
+    font-size: 30px;
+  }
+
+  .continue-action .main-button {
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+}
+
