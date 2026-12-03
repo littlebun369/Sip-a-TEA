@@ -35,3 +35,23 @@ continueBtn.addEventListener("click", () => {
     "Your little Yo-yo Card is coming soon.";
 });
 
+// Gentle rain sound
+const rainSound = document.getElementById("rainSound");
+const soundToggle = document.getElementById("soundToggle");
+
+if (rainSound && soundToggle) {
+  soundToggle.addEventListener("click", () => {
+    if (rainSound.paused) {
+      rainSound.volume = 0.2;
+
+      rainSound.play().then(() => {
+        soundToggle.textContent = "Sound On";
+      }).catch(() => {
+        soundToggle.textContent = "Sound Off";
+      });
+    } else {
+      rainSound.pause();
+      soundToggle.textContent = "Sound Off";
+    }
+  });
+}
