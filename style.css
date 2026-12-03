@@ -288,3 +288,214 @@ footer p {
   }
 }
 
+/* =================================
+   SIP A TEA — TAROT CARD EXPERIENCE
+================================= */
+
+/* Respect hidden elements */
+#drawStage[hidden],
+#cardResult[hidden] {
+  display: none !important;
+}
+
+/* Mindful card introduction */
+.mindful-token {
+  font-size: 2.2rem;
+  margin: 12px auto;
+  text-align: center;
+}
+
+.mindful-title {
+  text-align: center;
+  color: var(--brown);
+  margin: 10px 0;
+}
+
+.card-count {
+  text-align: center;
+  color: var(--soft-brown);
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  margin: 12px 0;
+}
+
+/* Drawing stage */
+#drawStage {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+#magicMoment {
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 24px;
+}
+
+/* Pearl light */
+.pearl-orb {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 25%,
+      #ffffff 0%,
+      #f8f4ed 22%,
+      #d9d5df 58%,
+      #b9b2c5 100%);
+  box-shadow:
+    0 0 15px rgba(255,255,255,0.9),
+    0 0 35px rgba(211,202,221,0.65),
+    inset -6px -7px 12px rgba(120,110,145,0.16);
+  animation: pearlGlow 2s ease-in-out infinite alternate;
+}
+
+/* Blue luminous star */
+.blue-star {
+  width: 58px;
+  height: 58px;
+  background: radial-gradient(circle, #e7f4ff 0%, #9dc9ee 45%, #6f9dc8 100%);
+  clip-path: polygon(
+    50% 0%, 61% 36%, 100% 50%,
+    61% 64%, 50% 100%, 39% 64%,
+    0% 50%, 39% 36%
+  );
+  filter: drop-shadow(0 0 12px rgba(125,185,235,0.85));
+  animation: starGlow 1.5s ease-in-out infinite alternate;
+}
+
+/* Drawing message */
+#drawMessage {
+  color: var(--soft-brown);
+  text-align: center;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+/* Tarot result */
+#cardResult {
+  text-align: center;
+  padding: 20px 12px 35px;
+}
+
+#tarotCard {
+  width: min(100%, 310px);
+  min-height: 420px;
+  margin: 20px auto;
+  padding: 24px 20px;
+  border: 1px solid rgba(255,255,255,0.75);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg,
+      rgba(255,255,255,0.48),
+      transparent 45%),
+    var(--card-colour, #c7a0a0);
+  box-shadow:
+    0 12px 28px rgba(90,75,65,0.13),
+    inset 0 1px 4px rgba(255,255,255,0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+#tarotNumber {
+  color: rgba(70,60,55,0.72);
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+}
+
+#tarotName {
+  color: #51483f;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* Raised ceramic symbol */
+#tarotSymbol {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px auto;
+}
+
+#tarotSymbol svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter:
+    drop-shadow(2px 5px 3px rgba(70,60,55,0.22))
+    drop-shadow(-1px -1px 1px rgba(255,255,255,0.55));
+}
+
+#tarotEnglish,
+#tarotChinese {
+  color: #51483f;
+  line-height: 1.8;
+  font-size: 0.9rem;
+  max-width: 260px;
+  margin: 5px auto;
+}
+
+#tarotChinese {
+  font-size: 0.95rem;
+}
+
+/* Gentle button spacing */
+#drawAgainBtn {
+  margin: 18px auto 0;
+}
+
+/* Light animations */
+@keyframes pearlGlow {
+  from {
+    transform: scale(0.94);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes starGlow {
+  from {
+    transform: scale(0.9) rotate(0deg);
+    opacity: 0.75;
+  }
+  to {
+    transform: scale(1.12) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  #drawStage {
+    padding: 25px 10px;
+  }
+
+  #tarotCard {
+    width: min(100%, 290px);
+    min-height: 400px;
+    padding: 20px 16px;
+  }
+
+  #tarotSymbol {
+    width: 130px;
+    height: 130px;
+  }
+
+  #tarotEnglish,
+  #tarotChinese {
+    max-width: 245px;
+  }
+}
+
