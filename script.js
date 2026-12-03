@@ -466,3 +466,41 @@ if (rainSound && soundToggle) {
     }
   });
 }
+
+// Random little surprises in the tea and cake scenes
+
+function showRandomSurprise(ids) {
+  const delay = 4000 + Math.random() * 8000;
+
+  setTimeout(() => {
+    const availableItems = ids
+      .map(id => document.getElementById(id))
+      .filter(item => item);
+
+    if (availableItems.length === 0) return;
+
+    // Show one surprise at a time
+    const item = availableItems[
+      Math.floor(Math.random() * availableItems.length)
+    ];
+
+    item.classList.remove("pop-in");
+    void item.offsetWidth;
+    item.classList.add("pop-in");
+
+    // Remove the animation after it finishes
+    setTimeout(() => {
+      item.classList.remove("pop-in");
+
+      // Randomly show another little surprise later
+      showRandomSurprise(ids);
+    }, 2800);
+
+  }, delay);
+}
+
+// Tea area: tea bag or lemon
+showRandomSurprise(["teaBag", "lemonSlice"]);
+
+// Cake area: chef hat or cherry
+showRandomSurprise(["chefHat", "cherry"]);
