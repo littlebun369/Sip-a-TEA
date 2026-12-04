@@ -231,7 +231,16 @@ h2 {
 /* SOUND BUTTON */
 
 .sound-toggle {
-  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  margin: 12px auto 18px;
+  padding: 8px 20px;
+  border: 1px solid #D8CBBE;
+  border-radius: 20px;
+  background: #F4EEE5;
+  color: #76695F;
+  font-size: 13px;
+  cursor: pointer;
 }
 
 /* FOOTER */
