@@ -818,3 +818,21 @@ footer p {
   }
 }
 
+
+.corner-link {
+  display: inline-block;
+  margin: 18px 24px 0;
+  padding: 7px 12px;
+  color: #8e9b91;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border: 1px solid #d8cdbd;
+  border-radius: 20px;
+  transition: background .3s, color .3s;
+}
+
+.corner-link:hover {
+  background: #e8dfd1;
+  color: #786b5e;
+}
