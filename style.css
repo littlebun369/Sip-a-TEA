@@ -626,28 +626,18 @@ footer p {
   font-size: 29px;
 }
 
-/* Chef hat */
-.chef-hat {
-  top: 0;
+/* Bubble Tea */
+.bubble-tea {
+  top: -5px;
   right: 10%;
-  width: 34px;
-  height: 25px;
-  background: #fffdf8;
-  border-radius: 14px 14px 5px 5px;
-  border: 1px solid #ddd4c8;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
-}
-
-.chef-hat::before {
-  content: "";
-  position: absolute;
-  bottom: -5px;
-  left: -2px;
-  width: 36px;
-  height: 8px;
-  background: #fffdf8;
-  border: 1px solid #ddd4c8;
-  border-radius: 5px;
+  font-size: 30px;
+  line-height: 1;
+  width: auto;
+  height: auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transform: rotate(8deg);
 }
 
 /* Cherry */
