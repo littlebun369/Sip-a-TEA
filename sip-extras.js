@@ -277,7 +277,7 @@
     probe.querySelectorAll("*").forEach(function (g) {
       if (!g.getTotalLength) return;
       var len = g.getTotalLength();
-      var n = Math.round(len * 3);
+      var n = Math.round(len * 5);
       for (var i = 0; i < n; i++) {
         var pt = g.getPointAtLength(Math.random() * len);
         var ang = Math.random() * Math.PI * 2;
