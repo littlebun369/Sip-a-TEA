@@ -52,7 +52,7 @@
   var CSS = [
     /* 冰塊 */
     ".sipx-ice{margin:26px auto;max-width:360px;padding:0 12px}",
-    ".sipx-ice-tray{display:flex;justify-content:center;gap:34px;padding:20px 16px 16px;background:linear-gradient(#e4edf0,#d3e2e6);border:1px solid #c3d3d8;border-radius:18px;box-shadow:inset 0 3px 8px rgba(255,255,255,.7),0 4px 10px rgba(90,110,115,.12)}",
+    ".sipx-ice-tray{display:flex;justify-content:center;gap:34px;padding:10px 16px}",
     ".sipx-cube{position:relative;width:84px;height:84px;border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(190,214,222,.5));border:2px solid rgba(255,255,255,.85);box-shadow:inset -5px -6px 10px rgba(130,165,175,.25),inset 4px 4px 8px rgba(255,255,255,.7),0 6px 10px rgba(90,110,115,.15);animation:sipx-float 4.6s ease-in-out infinite}",
     ".sipx-cube::before{content:'';position:absolute;left:10px;top:9px;width:22px;height:7px;border-radius:6px;background:rgba(255,255,255,.85);transform:rotate(-24deg)}",
     ".sipx-cube-b{animation-duration:5.4s;animation-delay:-2s}",
@@ -106,9 +106,7 @@
     ".sipx-rim{position:absolute;left:21px;top:21px;width:168px;height:168px;border-radius:50%;background:#fff;border:3px solid #ece6da;box-shadow:0 4px 8px rgba(75,55,38,.12)}",
     ".sipx-tea{position:absolute;left:14px;top:14px;width:134px;height:134px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#dccaa3,#c2a67e);box-shadow:inset 0 4px 10px rgba(110,85,55,.3)}",
     ".sipx-tea svg{position:absolute;inset:0;width:100%;height:100%}",
-    ".sipx-pat{fill:none;stroke:#4e4639;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.1 6.6}",
-    ".sipx-pat.sipx-solid-dot{fill:#4e4639}",
-    ".sipx-leaf{fill:#5c5547;opacity:.85}",
+    ".sipx-dust{fill:#4e4639}",
     ".sipx-tea.is-in svg{animation:sipx-fade .7s ease both}",
     "@keyframes sipx-fade{from{opacity:0;transform:scale(.88) rotate(-6deg)}to{opacity:1;transform:none}}",
 
@@ -266,16 +264,45 @@
     teaOverlay.querySelector("#sipxTeaAgain").addEventListener("click", drawTea);
   }
 
-  function leaves() {
+  /* 幼粉：沿住圖案線條灑好多細點，邊緣自然散開 */
+  function powder(shapeHtml) {
+    var NS = "http://www.w3.org/2000/svg";
+    var probe = document.createElementNS(NS, "svg");
+    probe.setAttribute("viewBox", "0 0 100 100");
+    probe.style.cssText = "position:absolute;width:0;height:0;visibility:hidden";
+    probe.innerHTML = shapeHtml;
+    document.body.appendChild(probe);
+
     var out = "";
-    for (var i = 0; i < 10; i++) {
+    probe.querySelectorAll("*").forEach(function (g) {
+      if (!g.getTotalLength) return;
+      var len = g.getTotalLength();
+      var n = Math.round(len * 3);
+      for (var i = 0; i < n; i++) {
+        var pt = g.getPointAtLength(Math.random() * len);
+        var ang = Math.random() * Math.PI * 2;
+        var d = Math.random() * Math.random() * 3.4;
+        var x = pt.x + Math.cos(ang) * d;
+        var y = pt.y + Math.sin(ang) * d;
+        var r = 0.35 + Math.random() * 0.75;
+        out += '<circle class="sipx-dust" cx="' + x.toFixed(2) + '" cy="' + y.toFixed(2) +
+               '" r="' + r.toFixed(2) + '" fill-opacity="' + (0.5 + Math.random() * 0.5).toFixed(2) + '"/>';
+      }
+    });
+    document.body.removeChild(probe);
+    return out;
+  }
+
+  /* 茶面零星嘅散粉 */
+  function specks() {
+    var out = "";
+    for (var i = 0; i < 46; i++) {
       var ang = Math.random() * Math.PI * 2;
-      var r = 38 + Math.random() * 8;
-      var x = 50 + Math.cos(ang) * r;
-      var y = 50 + Math.sin(ang) * r;
-      var rot = Math.floor(Math.random() * 180);
-      out += '<ellipse class="sipx-leaf" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) +
-             '" rx="2.6" ry="1.2" transform="rotate(' + rot + ' ' + x.toFixed(1) + ' ' + y.toFixed(1) + ')"/>';
+      var r = 30 + Math.random() * 16;
+      out += '<circle class="sipx-dust" cx="' + (50 + Math.cos(ang) * r).toFixed(2) +
+             '" cy="' + (50 + Math.sin(ang) * r).toFixed(2) +
+             '" r="' + (0.3 + Math.random() * 0.5).toFixed(2) +
+             '" fill-opacity="' + (0.35 + Math.random() * 0.4).toFixed(2) + '"/>';
     }
     return out;
   }
@@ -285,8 +312,8 @@
     teaLast = i;
     var p = PATTERNS[i];
     teaSvgHost.classList.remove("is-in");
-    teaSvgHost.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true">' + leaves() +
-      '<g class="sipx-pat">' + SHAPES[p.id] + '</g></svg>';
+    teaSvgHost.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true">' + specks() +
+      powder(SHAPES[p.id]) + '</svg>';
     void teaSvgHost.offsetWidth;
     teaSvgHost.classList.add("is-in");
     teaOverlay.querySelector("#sipxTeaName").textContent = p.en + " " + p.zh;
