@@ -326,7 +326,7 @@
   var message = document.getElementById("mrMessage");
   var resetButton = document.getElementById("mrReset");
   var moodButtons = Array.prototype.slice.call(room.querySelectorAll("[data-mood]"));
-   var rainButtons = Array.prototype.slice.call(room.querySelectorAll("[data-rain-choice]"));
+   
   var finishTimer = null;
   var previousFocus = null;
 
