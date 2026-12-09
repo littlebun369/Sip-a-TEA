@@ -47,6 +47,97 @@
     .mr-mood span{display:block;margin-top:4px;color:#e0d6d8;font-size:11px}
     .mr-message{min-height:27px;margin:17px 0 0;color:#f2dfe0;font:italic 15px Georgia,serif}
     .mr-reset{margin-top:10px;border:0;background:transparent;color:#d9cbd1;text-decoration:underline;text-underline-offset:4px;font:inherit;font-size:12px;cursor:pointer}
+   /* Moonlit Release — Sip a Tea soft style */
+.mr-room {
+  background: #f5f0e7;
+  color: #756657;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.mr-room-inner {
+  background: #f5f0e7;
+}
+
+.mr-brand {
+  color: #756657;
+}
+
+.mr-close {
+  border: 1px solid #e7ded1;
+  background: #fffdf8;
+  color: #756657;
+}
+
+.mr-controls {
+  background: #fffdf8;
+  border: 1px solid #e7ded1;
+  border-radius: 38px;
+}
+
+.mr-prompt {
+  color: #756657;
+}
+
+.mr-hint,
+.mr-mood span {
+  color: #a39482;
+}
+
+.mr-mood {
+  border: 1px solid #e7ded1;
+  border-radius: 50%;
+  color: #756657;
+  background: #faf8f5;
+}
+
+.mr-mood:nth-child(1) { background: #f5e9e4; }
+.mr-mood:nth-child(2) { background: #efedf0; }
+.mr-mood:nth-child(3) { background: #edf0e7; }
+.mr-mood:nth-child(4) { background: #e9e4ed; }
+
+.mr-mood[aria-pressed="true"] {
+  border: 2px solid #a39482;
+  box-shadow: none;
+}
+
+.mr-message {
+  color: #8d7b83;
+}
+
+.mr-reset {
+  color: #8e8293;
+}
+
+.mr-shower-head {
+  position: absolute;
+  z-index: 4;
+  top: 12%;
+  left: 65%;
+  width: 130px;
+}
+
+.mr-shower-head svg {
+  display: block;
+  width: 100%;
+}
+
+.mr-shower-stream {
+  top: 21%;
+  left: 70%;
+}
+
+@media(max-width:650px) {
+  .mr-shower-head {
+    top: 12%;
+    left: 61%;
+    width: 100px;
+  }
+
+  .mr-shower-stream {
+    top: 22%;
+    left: 68%;
+  }
+}
     @media(max-width:650px){
       .mr-token-wrap{padding:0 14px;margin-bottom:28px}
       .mr-token-card{justify-content:flex-start;padding:18px 15px;border-radius:24px;gap:13px}
