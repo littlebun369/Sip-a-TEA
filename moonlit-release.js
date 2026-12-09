@@ -2,7 +2,7 @@
 /* =========================================================
    SIP A TEA — MOONLIT RELEASE
    Background image:
-   images/moonlit-release-scene.png
+   moonlit-release-scene.png
    ========================================================= */
 (function () {
   "use strict";
@@ -25,7 +25,7 @@
     .mr-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto 14px}
     .mr-brand{font:normal clamp(25px,4vw,38px) Georgia,serif;color:#f4dfe0;letter-spacing:.4px}
     .mr-close{border:1px solid rgba(255,245,235,.4);border-radius:30px;padding:9px 16px;background:rgba(255,248,240,.13);color:#fff9f1;font:inherit;cursor:pointer}
-    .mr-scene{position:relative;isolation:isolate;max-width:1180px;height:min(63vh,690px);min-height:390px;margin:auto;overflow:hidden;border:1px solid rgba(255,255,255,.2);border-radius:24px;background:#384052 url("images/moonlit-release-scene.png") center 54%/cover no-repeat;box-shadow:0 18px 45px rgba(0,0,0,.28)}
+    .mr-scene{position:relative;isolation:isolate;max-width:1180px;height:min(63vh,690px);min-height:390px;margin:auto;overflow:hidden;border:1px solid rgba(255,255,255,.2);border-radius:24px;background:#384052 url("moonlit-release-scene.png") center 54%/cover no-repeat;box-shadow:0 18px 45px rgba(0,0,0,.28)}
     .mr-scene:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(20,27,43,.05),transparent 48%,rgba(20,25,36,.14));pointer-events:none}
     .mr-scene-caption{position:absolute;z-index:3;left:24px;top:22px;max-width:260px;color:#fff5ee;text-shadow:0 2px 12px rgba(25,28,42,.55)}
     .mr-scene-caption strong{display:block;font:italic 22px Georgia,serif;font-weight:normal}
