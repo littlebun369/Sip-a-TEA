@@ -330,12 +330,24 @@
   var finishTimer = null;
   var previousFocus = null;
 
-  var moods = {
-    weep: { width: "3px", message: "A little at a time. Let the quiet hold you." },
-    cry:  { width: "6px", message: "You can let the tears come. Nothing needs fixing right now." },
-    sob:  { width: "10px", message: "Breathe when you can. This moment will move through you." },
-    wail: { width: "15px", message: "Let it pour, then let the stillness return." }
-  };
+var moods = {
+  weep: {
+    rain: "drizzle",
+    message: "A little at a time. Let the quiet hold you."
+  },
+  cry: {
+    rain: "light",
+    message: "You can let the tears come. Nothing needs fixing right now."
+  },
+  sob: {
+    rain: "moderate",
+    message: "Breathe when you can. This moment will move through you."
+  },
+  wail: {
+    rain: "heavy",
+    message: "Let it pour, then let the stillness return."
+  }
+};
 
   function clearFlow() {
   scene.classList.remove("is-running");
