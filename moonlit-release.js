@@ -163,7 +163,7 @@
           ${GARDEN}
           <div class="mr-scene-caption">
             <strong>Let it out.</strong>
-            <span>You're safe to pause here. 喺度停一停，好安全。</span>
+            <span>You're safe to pause here. 響度停一停，好安全。</span>
           </div>
           <div class="mr-rain-layer" aria-hidden="true"></div>
         </div>
@@ -171,10 +171,10 @@
           <p class="mr-prompt">What does this moment feel like?<span class="mr-zh">呢一刻係咩感覺？</span></p>
           <p class="mr-hint">Choose gently. There is no right or wrong way.<span class="mr-zh">慢慢揀，冇對錯。</span></p>
           <div class="mr-moods">
-            <button class="mr-mood" type="button" data-mood="weep" aria-pressed="false"><b>Weep</b><span>A gentle flow · 輕輕流</span></button>
-            <button class="mr-mood" type="button" data-mood="cry" aria-pressed="false"><b>Cry</b><span>A steady flow · 穩穩流</span></button>
-            <button class="mr-mood" type="button" data-mood="sob" aria-pressed="false"><b>Sob</b><span>A stronger flow · 大啲流</span></button>
-            <button class="mr-mood" type="button" data-mood="wail" aria-pressed="false"><b>Wail</b><span>Let it pour · 盡情傾盆</span></button>
+            <button class="mr-mood" type="button" data-mood="weep" aria-pressed="false"><b>Weep</b><span>A gentle flow · 細細雨</span></button>
+            <button class="mr-mood" type="button" data-mood="cry" aria-pressed="false"><b>Cry</b><span>A steady flow · 大滴雨</span></button>
+            <button class="mr-mood" type="button" data-mood="sob" aria-pressed="false"><b>Sob</b><span>A stronger flow · 密密落</span></button>
+            <button class="mr-mood" type="button" data-mood="wail" aria-pressed="false"><b>Wail</b><span>Let it pour · 傾盆大雨</span></button>
           </div>
           <p class="mr-message" id="mrMessage" aria-live="polite"></p>
           <button class="mr-reset" id="mrReset" type="button">Begin another quiet moment · 再靜一靜</button>
@@ -195,9 +195,9 @@
   var DEFAULT = "Take your time. You don't need to explain anything. · 慢慢嚟，你唔使解釋任何嘢。";
   var moods = {
     weep: { rain: "drizzle",  message: "A little at a time. Let the quiet hold you. · 一啲一啲嚟，等安靜抱住你。" },
-    cry:  { rain: "light",    message: "You can let the tears come. Nothing needs fixing right now. · 眼淚想落就落，而家乜都唔使修補。" },
-    sob:  { rain: "moderate", message: "Breathe when you can. This moment will move through you. · 有氣就呼吸，呢一刻會慢慢流過。" },
-    wail: { rain: "heavy",    message: "Let it pour, then let the stillness return. · 盡情傾盆，之後平靜自然返嚟。" }
+    cry:  { rain: "light",    message: "You can let the tears come. Nothing needs fixing right now. · 眼淚想流就流，而家乜都唔使修補。" },
+    sob:  { rain: "moderate", message: "Breathe when you can. This moment will move through you. · 吸口氣，呢一刻會慢慢流過。" },
+    wail: { rain: "heavy",    message: "Let it pour, then let the stillness return. · 傾盆大雨，之後平靜自然返嚟。" }
   };
 
   function clearFlow() {
