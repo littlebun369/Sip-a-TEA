@@ -295,16 +295,6 @@
         <div class="mr-controls">
           <p class="mr-prompt">What does this moment feel like?</p>
           <p class="mr-hint">Choose gently. There is no right or wrong way.</p>
-          
-<div class="mr-rain-controls">
-  <p class="mr-rain-title">Rain in the garden</p>
-  <div class="mr-rain-options">
-    <button class="mr-rain-choice" data-rain-choice="drizzle" aria-pressed="true" type="button">Drizzle</button>
-    <button class="mr-rain-choice" data-rain-choice="light" aria-pressed="false" type="button">Light</button>
-    <button class="mr-rain-choice" data-rain-choice="moderate" aria-pressed="false" type="button">Moderate</button>
-    <button class="mr-rain-choice" data-rain-choice="heavy" aria-pressed="false" type="button">Downpour</button>
-  </div>
-</div>
 
           <div class="mr-moods">
             <button class="mr-mood" type="button" data-mood="weep" aria-pressed="false"><b>Weep</b><span>A gentle flow</span></button>
