@@ -189,6 +189,44 @@
     left: 68%;
   }
 }
+
+.mr-rain-controls {
+  margin:0 0 22px;
+}
+
+.mr-rain-title {
+  margin:0 0 10px;
+  color:#e9dfe0;
+  font:normal 16px Georgia,serif;
+}
+
+.mr-rain-options {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+}
+
+.mr-rain-choice {
+  padding:10px 5px;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;
+  background:rgba(255,255,255,.07);
+  color:#f5eeee;
+  font:12px Georgia,serif;
+  cursor:pointer;
+}
+
+.mr-rain-choice[aria-pressed="true"] {
+  background:rgba(222,190,202,.3);
+  border-color:#e8cbd5;
+}
+
+@media(max-width:650px) {
+  .mr-rain-options {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
 @media (min-width: 651px) {
   .mr-scene {
     background-position: center 35%;
