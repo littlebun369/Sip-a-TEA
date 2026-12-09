@@ -138,6 +138,11 @@
     left: 68%;
   }
 }
+@media (min-width: 651px) {
+  .mr-scene {
+    background-position: center 35%;
+  }
+}
     @media(max-width:650px){
       .mr-token-wrap{padding:0 14px;margin-bottom:28px}
       .mr-token-card{justify-content:flex-start;padding:18px 15px;border-radius:24px;gap:13px}
