@@ -252,7 +252,7 @@
             <span>You're safe to pause here.</span>
           </div>
   
-<div class="mr-shower-stream" aria-hidden="true"></div>
+<div class="mr-rain-layer" aria-hidden="true"></div>
         </div>
         <div class="mr-controls">
           <p class="mr-prompt">What does this moment feel like?</p>
