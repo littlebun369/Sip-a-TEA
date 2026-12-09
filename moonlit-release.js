@@ -375,24 +375,18 @@ var moods = {
     }
   }
 
-  function chooseMood(event) {
-    var button = event.currentTarget;
-    var mood = button.getAttribute("data-mood");
-    var setting = moods[mood];
+function chooseMood(event) {
+  var button = event.currentTarget;
+  var mood = button.getAttribute("data-mood");
+  var setting = moods[mood];
 
-    clearFlow();
-    button.setAttribute("aria-pressed", "true");
-    scene.setAttribute("data-mood", mood);
-    scene.style.setProperty("--mr-stream-width", setting.width);
-    scene.classList.add("is-running");
-    message.textContent = "The water is flowing…";
+  clearFlow();
 
-    finishTimer = window.setTimeout(function () {
-      scene.classList.remove("is-running");
-      message.textContent = setting.message + " The bath is warm and waiting.";
-      finishTimer = null;
-    }, 4200);
-  }
+  button.setAttribute("aria-pressed", "true");
+  scene.setAttribute("data-rain", setting.rain);
+
+  message.textContent = setting.message;
+}
 
   token.addEventListener("click", openRoom);
   closeButton.addEventListener("click", closeRoom);
