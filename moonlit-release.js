@@ -338,15 +338,13 @@
   };
 
   function clearFlow() {
-    if (finishTimer) window.clearTimeout(finishTimer);
-    finishTimer = null;
-    scene.classList.remove("is-running");
-    scene.removeAttribute("data-mood");
-    scene.style.removeProperty("--mr-stream-width");
-    moodButtons.forEach(function (button) {
-      button.setAttribute("aria-pressed", "false");
-    });
-  }
+  scene.classList.remove("is-running");
+  scene.removeAttribute("data-mood");
+
+  moodButtons.forEach(function (button) {
+    button.setAttribute("aria-pressed", "false");
+  });
+}
 
   function openRoom() {
     previousFocus = document.activeElement;
