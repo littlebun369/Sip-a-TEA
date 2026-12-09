@@ -30,12 +30,63 @@
     .mr-scene-caption{position:absolute;z-index:3;left:24px;top:22px;max-width:260px;color:#fff5ee;text-shadow:0 2px 12px rgba(25,28,42,.55)}
     .mr-scene-caption strong{display:block;font:italic 22px Georgia,serif;font-weight:normal}
     .mr-scene-caption span{display:block;margin-top:5px;font:italic 13px Georgia,serif}
-    .mr-shower-stream{position:absolute;z-index:2;top:17%;left:65.5%;width:2px;height:0;opacity:0;transform:translateX(-50%);border-radius:50%;background:repeating-linear-gradient(180deg,rgba(255,255,255,.95) 0 5px,rgba(220,225,239,.15) 5px 10px);filter:drop-shadow(0 0 4px rgba(255,255,255,.7));transition:height .35s ease,opacity .25s ease,width .25s ease}
-    .mr-scene.is-running .mr-shower-stream{height:43%;opacity:.92;width:var(--mr-stream-width,5px);animation:mr-water .24s linear infinite}
-    .mr-scene.is-running[data-mood="weep"] .mr-shower-stream{opacity:.48}
-    .mr-scene.is-running[data-mood="sob"] .mr-shower-stream{opacity:1}
-    .mr-scene.is-running[data-mood="wail"] .mr-shower-stream{opacity:1;filter:drop-shadow(0 0 7px rgba(255,255,255,.9))}
-    @keyframes mr-water{to{background-position:0 10px}}
+    
+/* Moonlit garden rain */
+.mr-rain-layer {
+  position:absolute;
+  inset:0;
+  z-index:2;
+  overflow:hidden;
+  pointer-events:none;
+  opacity:.18;
+  transition:opacity .4s ease;
+}
+
+.mr-rain-layer::before,
+.mr-rain-layer::after {
+  content:"";
+  position:absolute;
+  inset:-35% -15%;
+  background-image:repeating-linear-gradient(
+    105deg,
+    transparent 0 18px,
+    rgba(246,248,255,.72) 19px,
+    transparent 20px 42px
+  );
+  background-size:42px 74px;
+  animation:mr-rain-fall var(--mr-rain-speed, 2s) linear infinite;
+}
+
+.mr-rain-layer::after {
+  background-size:68px 100px;
+  background-position:24px 12px;
+  opacity:.6;
+}
+
+@keyframes mr-rain-fall {
+  to { transform:translate3d(-18px,74px,0); }
+}
+
+.mr-scene[data-rain="drizzle"] .mr-rain-layer {
+  opacity:.18;
+  --mr-rain-speed:2s;
+}
+
+.mr-scene[data-rain="light"] .mr-rain-layer {
+  opacity:.3;
+  --mr-rain-speed:1.3s;
+}
+
+.mr-scene[data-rain="moderate"] .mr-rain-layer {
+  opacity:.43;
+  --mr-rain-speed:.9s;
+}
+
+.mr-scene[data-rain="heavy"] .mr-rain-layer {
+  opacity:.58;
+  --mr-rain-speed:.55s;
+}
+
     .mr-controls{max-width:900px;margin:20px auto 0;padding:20px;border:1px solid rgba(255,255,255,.17);border-radius:22px;background:rgba(255,255,255,.08);backdrop-filter:blur(8px);text-align:center}
     .mr-prompt{margin:0 0 5px;color:#f5e8e6;font:normal 21px Georgia,serif}
     .mr-hint{margin:0 0 17px;color:#d4cbd0;font-size:13px}
