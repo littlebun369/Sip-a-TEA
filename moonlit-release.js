@@ -105,7 +105,25 @@
             <strong>Let it out.</strong>
             <span>You're safe to pause here.</span>
           </div>
-          <div class="mr-shower-stream" aria-hidden="true"></div>
+          <div class="mr-shower-head" aria-hidden="true">
+  <svg viewBox="0 0 100 45">
+    <path d="M10 8 H48 Q62 8 62 22 V30"
+      fill="none" stroke="#9b8878" stroke-width="5"
+      stroke-linecap="round"/>
+    <path d="M62 28 Q62 38 73 38 H91"
+      fill="none" stroke="#9b8878" stroke-width="5"
+      stroke-linecap="round"/>
+    <ellipse cx="82" cy="38" rx="17" ry="5"
+      fill="#d9d2df" stroke="#9b8878" stroke-width="2"/>
+    <g fill="#9b8878">
+      <circle cx="72" cy="39" r="1.2"/>
+      <circle cx="79" cy="40" r="1.2"/>
+      <circle cx="86" cy="40" r="1.2"/>
+      <circle cx="93" cy="39" r="1.2"/>
+    </g>
+  </svg>
+</div>
+<div class="mr-shower-stream" aria-hidden="true"></div>
         </div>
         <div class="mr-controls">
           <p class="mr-prompt">What does this moment feel like?</p>
