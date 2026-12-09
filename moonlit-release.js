@@ -381,10 +381,11 @@ function chooseMood(event) {
   token.addEventListener("click", openRoom);
   closeButton.addEventListener("click", closeRoom);
 
-  resetButton.addEventListener("click", function () {
-    clearFlow();
-    message.textContent = "Take your time. You don't need to explain anything.";
-  });
+ resetButton.addEventListener("click", function () {
+  clearFlow();
+  scene.setAttribute("data-rain", "drizzle");
+  message.textContent = "Take your time. You don't need to explain anything.";
+});
 
   moodButtons.forEach(function (button) {
     button.addEventListener("click", chooseMood);
