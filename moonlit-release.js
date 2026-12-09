@@ -246,7 +246,7 @@
           <div class="mr-brand" id="mrRoomTitle">Moonlit Release</div>
           <button class="mr-close" id="mrClose" type="button">← Back to Sip a Tea</button>
         </div>
-        <div class="mr-scene" id="mrScene" role="img" aria-label="A warm wooden soaking tub in a quiet Japanese stone garden under a pink silver full moon">
+        <div class="mr-scene" id="mrScene" data-rain="drizzle" role="img" aria-label="A warm wooden soaking tub in a quiet Japanese stone garden under a pink silver full moon">
           <div class="mr-scene-caption">
             <strong>Let it out.</strong>
             <span>You're safe to pause here.</span>
