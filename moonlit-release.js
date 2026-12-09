@@ -393,6 +393,20 @@
   moodButtons.forEach(function (button) {
     button.addEventListener("click", chooseMood);
   });
+   rainButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    var rain = button.getAttribute("data-rain-choice");
+
+    scene.setAttribute("data-rain", rain);
+
+    rainButtons.forEach(function (item) {
+      item.setAttribute(
+        "aria-pressed",
+        item === button ? "true" : "false"
+      );
+    });
+  });
+});
 
   document.addEventListener("keydown", function (event) {
     if (!room.hidden && event.key === "Escape") closeRoom();
