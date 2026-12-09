@@ -192,11 +192,11 @@
   var moodButtons = Array.prototype.slice.call(room.querySelectorAll("[data-mood]"));
   var previousFocus = null;
 
-  var DEFAULT = "Take your time. You don't need to explain anything. · 慢慢嚟，你唔使解釋任何嘢。";
+  var DEFAULT = "Take your time. You don't need to explain anything. · 慢慢嚟，你唔需要解釋任何嘢。";
   var moods = {
-    weep: { rain: "drizzle",  message: "A little at a time. Let the quiet hold you. · 一啲一啲嚟，等安靜抱住你。" },
-    cry:  { rain: "light",    message: "You can let the tears come. Nothing needs fixing right now. · 眼淚想流就流，而家乜都唔使修補。" },
-    sob:  { rain: "moderate", message: "Breathe when you can. This moment will move through you. · 吸口氣，呢一刻會慢慢流過。" },
+    weep: { rain: "drizzle",  message: "A little at a time. Let the quiet hold you. · 逐啲嚟，等安靜抱抱你。" },
+    cry:  { rain: "light",    message: "You can let the tears come. Nothing needs fixing right now. · 眼淚想流就流，而家乜都唔好煩住。" },
+    sob:  { rain: "moderate", message: "Breathe when you can. This moment will move through you. · 吸啖氣，呢一刻會慢慢流過。" },
     wail: { rain: "heavy",    message: "Let it pour, then let the stillness return. · 傾盆大雨，之後平靜自然返嚟。" }
   };
 
