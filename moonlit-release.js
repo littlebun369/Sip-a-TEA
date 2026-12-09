@@ -207,8 +207,7 @@
       .mr-scene-caption{left:13px;top:12px;max-width:155px}
       .mr-scene-caption strong{font-size:17px}
       .mr-scene-caption span{font-size:11px}
-      .mr-shower-stream{left:66%;top:18%}
-      .mr-scene.is-running .mr-shower-stream{height:39%}
+
       .mr-controls{margin-top:12px;padding:15px 11px;border-radius:17px}
       .mr-moods{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
       .mr-mood{min-height:67px}
