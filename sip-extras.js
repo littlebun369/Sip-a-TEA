@@ -43,9 +43,9 @@
     { jp: "一期一会", en: "Every meeting happens only once.", zh: "每次相遇都只有一次，好好珍惜。" },
     { jp: "七転び八起き", en: "Fall seven times, rise eight.", zh: "跌七次，第八次企返起身。" },
     { jp: "笑う門には福来る", en: "Fortune comes to the home that laughs.", zh: "笑口常開，福氣自然嚟。" },
-     { jp: "Korekara yoku naru これからよくなる", en: "Things will get better from here.", zh: "現在開始，情況好轉。" },
+     { jp: "これからよくなる", en: "Things will get better from here.", zh: "現在開始，情況好轉。" },
     { jp: "継続は力なり", en: "Persistence becomes power.", zh: "一步一步，積少成多。" },
-    { jp: "花より団子", en: "Dumplings over flowers.", zh: "有時食啖好嘢，比賞花更幸福。" }
+    { jp: "花より団子", en: "Dumplings over flowers.", zh: "食飽飽，比賞花更幸福。" }
   ];
 
   /* ---------- CSS ---------- */
