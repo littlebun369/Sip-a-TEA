@@ -45,6 +45,8 @@
     { jp: "笑う門には福来る", en: "Fortune comes to the home that laughs.", zh: "笑口常開，福氣自然嚟。" },
      { jp: "これからよくなる", en: "Things will get better from here.", zh: "現在開始，情況好轉。" },
     { jp: "継続は力なり", en: "Persistence becomes power.", zh: "一步一步，積少成多。" },
+     { jp: "水に流す", en: "Let it flow in the water Forgive and forget", zh: "讓它隨水流去吧。" },
+     { jp: "苦は楽の種", en: "Hardship is the seed of comfort No pain, no gain", zh: "不經一番寒徹骨，焉得梅花撲鼻香。" },
     { jp: "花より団子", en: "Dumplings over flowers.", zh: "食飽飽，比賞花更幸福。" }
   ];
 
